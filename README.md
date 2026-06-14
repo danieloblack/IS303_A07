@@ -1,39 +1,31 @@
 # Build 7 Book Market Pipeline
+Overview:
+This project is scraping data from Books to Scrape and creates the complete data pipline.
 
-# Overview
+#Features: 
+Scrapes book data from 3 pages
+Stores data in SqLite using Peewee
+Analyzes data using Pandas
+Uses a groupby operation
+Creates and saves a matplotlib chart
+Prints summary stats.
 
-This project scrapes book data from Books to Scrape and creates a complete data pipeline.
+#Files:
+build7_books.py
+analysis.txt
+books.db
+price_by_rating.png
+README.md
 
-# Features
-
-* Scrapes book data from 3 pages
-* Stores data in SQLite using Peewee
-* Analyzes data using Pandas
-* Uses a groupby operation
-* Creates and saves a matplotlib chart
-* Prints summary statistics
-
-# Files
-
-* build7_books.py
-* analysis.txt
-* books.db
-* price_by_rating.png
-* README.md
-
-# Required Packages
-
+#Required Packages
 pip install requests beautifulsoup4 peewee pandas matplotlib
 
-# Run the program 
-
+#Run the program
 python build7_books.py
 
-# Output 
-
+#Output
 The program creates:
+books.db
+price_by_rating.png when ran
 
- books.db
- price_by_rating.png
-
-The program also prints analysis results to the terminal.
+It also prints analysis results when ran in terminal. 
