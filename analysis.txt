@@ -1,0 +1,33 @@
+Dataset Description:
+
+I collected data from Books to Scrape.
+I scraped the first three pages of the website, which contain book listings. 
+The data I collected was title, price, and rating for each book. 
+The information was stored with a SQLite database called books.db using Peewee.
+
+Pipeline Description:
+
+The program starts by requesting data from the website using the requests library.
+The HTML is parsed using BeautifulSoup. The scrape_books function collects the title, price, and rating from each book on the page. 
+The data is then stored in a SQLite database through the store_books function.
+The analyze function loads the data into a Pandas DataFrame, performs a groupby operation on ratings, and calculates average prices.
+Finally, the visualize function creates and saves a bar chart.
+
+Findings:
+
+The analysis showed the total number of books scraped, the average book price, the highest price, and the lowest price.
+A light in the attic was number one on my list.
+I also grouped books by rating and calculated the average price for each rating. 
+The chart helped visualize how average book prices compare across ratings.
+
+Ethical Considerations:
+
+Books to Scrape is a website designed specifically for practicing web scraping. 
+I checked the HTTP status code before parsing each page and used time.sleep(1) between requests to avoid making requests too quickly. 
+No personal or private information was collected.
+
+Limitations:
+
+This project only scraped three pages of the website instead of the entire catalog. 
+The dataset is was for practice, not real life.
+With more time, I would scrape additional pages and compare prices across book categories.
